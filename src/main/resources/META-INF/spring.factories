@@ -1,0 +1,1 @@
+org.springframework.boot.env.EnvironmentPostProcessor=nl.hu.s3.alertbot.common.EnvironmentValidator

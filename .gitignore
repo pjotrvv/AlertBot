@@ -1,0 +1,35 @@
+# Environment
+.env
+.env.*
+*.env
+
+# Build output
+target/
+build/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local database (H2 file-based)
+*.mv.db
+*.trace.db
+
+# Maven wrapper jar (ignore binary)
+.mvn/wrapper/maven-wrapper.jar
+
+# Node (opencode skills + packages)
+node_modules/
+package-lock.json
