@@ -12,4 +12,5 @@ public interface ModerationActionRepository extends JpaRepository<ModerationActi
     List<ModerationAction> findByTargetUserId(UUID targetUserId);
     long countByTargetUserIdAndGuildIdAndActionTypeAndCreatedAtAfter(
         UUID targetUserId, UUID guildId, ActionType actionType, Instant after);
+    void deleteByTargetUserId(UUID targetUserId);
 }
